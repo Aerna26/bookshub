@@ -1,0 +1,39 @@
+.bg{background-image:url("https://plus.unsplash.com/premium_photo-1698084059435-a50ddfd69303?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDQyfHx8ZW58MHx8fHx8" );
+height:600px;
+background-size: 100% 100%;}
+
+.bg2{background-image: url("https://images.unsplash.com/photo-1513185041617-8ab03f83d6c5?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+height:200px;
+background-size: 100% 100%;
+}
+.sd{display: flex; justify-content: space-around;}
+
+.bgc{background-image:url("https://wallpaperaccess.com/full/2862102.jpg" );
+height:600px;
+background-size: 100% 100%;}
+.bgc p {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.card1{display: flex; justify-content: space-around; }
+.card2 {display: flex; justify-content: space-evenly;}
+.cd h4{background-color: rgb(17, 54, 17); color:white}
+.cd1 h4{background-color: rgb(234, 171, 54);}
+.divider{
+  font-family: "Iosevka Charon", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.logo{font-size: 34px; color: white;
+
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+@media screen and (max-width: 600px)  {
+  
+  
+}
